@@ -2,7 +2,9 @@
 
 ## Overview
 
-A complete, responsive personal portfolio and project showcase for Ugesh KC, a Full-Stack Web Developer and BCSIT student based in Kathmandu, Nepal. The site presents education, experience, technical capabilities, featured projects, and contact links in a clean, accessible single-page layout.
+A complete, responsive personal portfolio and project showcase by Ugesh KC, a Full-Stack Web Developer and BCSIT student based in Kathmandu, Nepal. The site presents education, experience, technical capabilities, featured projects, and contact links in a clean, accessible single-page layout.
+
+**Repository:** https://github.com/ugeshkc112/personal-developer-portfolio
 
 ## Features
 
@@ -55,9 +57,3 @@ Then visit `http://localhost:8000`.
 
 No live deployment is required for this submission.
 
-## Customization
-
-- Replace placeholder project demo and repository links in `index.html` with real URLs.
-- Replace the generic GitHub and LinkedIn contact URLs with your profile URLs.
-- Update project descriptions and credential details directly in `index.html`.
-- Theme preferences are automatically stored in the browser under `portfolio-theme`.
