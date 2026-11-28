@@ -57,3 +57,17 @@ Then visit `http://localhost:8000`.
 
 No live deployment is required for this submission.
 
+## Featured Repository Links
+
+- [MediCheck](https://github.com/satyam-th/MediCheck)
+- [Chinese-Laoshi](https://github.com/ugeshkc112/Chinese-Laoshi)
+- [Chinese Quiz](https://github.com/ugeshkc112/Project-one)
+
+## Verification
+
+- Tested with desktop and mobile viewport sizes
+- Confirmed theme switching and persistence
+- Confirmed mobile navigation open and close behavior
+- Confirmed project modal open, close, backdrop, and keyboard behavior
+- Confirmed no horizontal page overflow
+
