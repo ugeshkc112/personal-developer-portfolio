@@ -1,5 +1,22 @@
+function getSavedTheme() {
+  try {
+    return localStorage.getItem("portfolio-theme");
+  } catch {
+    return null;
+  }
+}
+
+function saveTheme(theme) {
+  try {
+    localStorage.setItem("portfolio-theme", theme);
+  } catch {
+    // The selected theme still applies for the current page session.
+  }
+}
+
+// Restore the saved theme before the page finishes rendering.
 document.documentElement.dataset.theme =
-  localStorage.getItem("portfolio-theme") ||
+  getSavedTheme() ||
   (window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
 
 const themeToggle = document.querySelector(".theme-toggle");
@@ -17,6 +34,9 @@ function updateThemeControl() {
   const isDark = document.documentElement.dataset.theme === "dark";
   themeToggle.setAttribute("aria-label", `Switch to ${isDark ? "light" : "dark"} theme`);
   themeIcon.textContent = isDark ? "◑" : "◐";
+
+  const themeColor = document.querySelector('meta[name="theme-color"]');
+  if (themeColor) themeColor.setAttribute("content", isDark ? "#171916" : "#f3f1eb");
 }
 
 updateThemeControl();
@@ -24,7 +44,7 @@ updateThemeControl();
 themeToggle.addEventListener("click", () => {
   const nextTheme = document.documentElement.dataset.theme === "dark" ? "light" : "dark";
   document.documentElement.dataset.theme = nextTheme;
-  localStorage.setItem("portfolio-theme", nextTheme);
+  saveTheme(nextTheme);
   updateThemeControl();
 });
 
