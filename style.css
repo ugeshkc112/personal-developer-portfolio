@@ -1,3 +1,4 @@
+/* Theme colors and shared layout values */
 :root {
   --bg: #f3f1eb;
   --surface: #faf9f5;
@@ -13,6 +14,7 @@
   --container: 1180px;
 }
 
+/* Dark theme overrides */
 html[data-theme="dark"] {
   --bg: #171916;
   --surface: #20231f;
@@ -341,6 +343,7 @@ button { cursor: pointer; }
 
 :focus-visible { outline: 3px solid #78a900; outline-offset: 3px; }
 
+/* Tablet and desktop layout */
 @media (min-width: 640px) {
   .container { width: min(calc(100% - 64px), var(--container)); }
   .nav-links { left: 32px; right: 32px; }
@@ -361,6 +364,7 @@ button { cursor: pointer; }
   .modal-actions { grid-template-columns: 1fr; }
 }
 
+/* Desktop navigation and project layout */
 @media (min-width: 768px) {
   .nav { gap: 16px; }
   .menu-toggle { display: none; }

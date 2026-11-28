@@ -28,6 +28,7 @@ themeToggle.addEventListener("click", () => {
   updateThemeControl();
 });
 
+// Mobile navigation state.
 function closeMenu() {
   menuToggle.setAttribute("aria-expanded", "false");
   menuToggle.setAttribute("aria-label", "Open navigation menu");
@@ -45,6 +46,7 @@ navLinks.querySelectorAll("a").forEach((link) => {
   link.addEventListener("click", closeMenu);
 });
 
+// Populate and open the project details popup.
 function openModal(button) {
   previouslyFocusedElement = document.activeElement;
   modalTitle.textContent = button.dataset.title;
@@ -76,6 +78,7 @@ document.querySelectorAll("[data-modal-close]").forEach((element) => {
   element.addEventListener("click", closeModal);
 });
 
+// Close with Escape and keep keyboard focus inside the open modal.
 document.addEventListener("keydown", (event) => {
   if (event.key === "Escape") {
     closeModal();
